@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Cofre de senhas para equipes, com criptografia de ponta a ponta, login Microsoft e hospedagem no Azure.</b><br>
-  Projeto de <a href="https://www.linkedin.com/in/SEU-PERFIL">Saymon Cunha</a> · código-fonte fechado · esta página é a vitrine do produto
+  Projeto de <a href="https://www.linkedin.com/in/sscunha/">Saymon Cunha</a> · código-fonte fechado · esta página é a vitrine do produto
 </p>
 
 ---
@@ -97,7 +97,7 @@ Só **2 dependências de runtime** no projeto todo, o que deixa bem menos superf
 
 ## Quer usar na sua empresa?
 
-O código-fonte não é público. Se você quer o Chaveiro na sua equipe, com a sua logo e hospedado no seu Azure, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL).
+O código-fonte não é público. Se você quer o Chaveiro na sua equipe, com a sua logo e hospedado no seu Azure, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/sscunha/).
 
 ---
 
